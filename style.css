@@ -1,0 +1,1002 @@
+nav {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s;
+    
+}
+
+nav ul li a:hover{
+    color:#f39c12
+}
+
+
+body{
+    background-color: rgb(242, 177, 198);
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    color: white;
+    
+
+}
+
+.top-button {
+    background-color: rgb(250, 112, 158);
+    gap: 20px;
+    align-items: center;
+    color:whitesmoke;
+    display: flex;
+    padding: 80px 80px;
+    border-radius: 10px;
+    border-color: hotpink;
+    cursor: pointer;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease;
+ 
+}
+
+.top-button:hover {
+    background-color:  #f099c5; /* لون مختلف يظهر مع التأثير */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.bottom-button {
+    background-color: rgb(250, 112, 158);
+    gap: 20px;
+    align-items: center;
+    color:whitesmoke;
+    display: flex;
+    padding: 80px 80px;
+    border-radius: 10px;
+    border-color: hotpink;
+    cursor: pointer;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.bottom-button:hover {
+    background-color:  #f099c5; /* لون مختلف يظهر مع التأثير */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.dress-button {
+    background-color: rgb(250, 112, 158);
+    gap: 20px;
+    align-items: center;
+    color:whitesmoke;
+    display: flex;
+    padding: 80px 80px;
+    border-radius: 10px;
+    border-color: hotpink;
+    cursor: pointer;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.dress-button:hover {
+    background-color:  #f099c5; /* لون مختلف يظهر مع التأثير */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+.back {
+    background-color: rgb(250, 112, 158);
+    color: whitesmoke;
+    padding: 20px 20px;
+    border-radius: 10px;
+    border-color: hotpink;
+    cursor: pointer;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease;
+
+    position: fixed;   /* تثبيت الزرار */
+    bottom: 20px;      /* يبعد 20 بكسل من تحت */
+    left: 50%;         /* يحطه في المنتصف أفقياً */
+    transform: translateX(-50%);  /* عشان المركز يبقى تمام */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.back:hover {
+    background-color: #f099c5;
+}
+
+
+
+
+.buttons {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.navyshirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172000.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.navyshirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.browntop {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172025.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.browntop:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.whiteblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172101.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.whiteblouse:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.pinkblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 214038.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkblouse:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+/* *************************************************************************** */
+
+.buttons2 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container2 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.greyshirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 195516.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.greyshirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.bluetop {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 195544.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.bluetop:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.whiteblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 195608.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.whiteblouse:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.pinkshirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 195647.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkshirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+/* ******************************************************************* */
+
+.buttons3 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container3 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.shirt3 {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 044947.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.shirt3:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.mintgreentop {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172025.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.mintgreentop:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.blackblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172101.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.blackblouse:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.yellowshirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 214038.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.yellowshirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+/* ************************************************************ */
+
+.buttons4 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container4 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.shirt4 {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172000.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.shirt4:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.redblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172025.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.redblouse:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.orangetop {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 172101.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.orangetop:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.beigeblouse {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-12 214038.png');
+  background-size: cover; 
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; 
+}
+.beigeblouse:active {
+  transform: scale(0.95); 
+  filter: brightness(0.9); 
+}
+/* *********************************************************************************** */
+
+.buttons5 {
+    display: flex;
+    gap: 20px; 
+}
+
+.btn-container5 p {
+    display: block; 
+    white-space: pre-line; 
+    text-align: center; 
+    margin-top: 5px;
+}
+
+.bluetrousres {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 050227.png');
+  background-size: cover; 
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; 
+}
+.bluetrousres:active {
+  transform: scale(0.95); 
+  filter: brightness(0.9); 
+}
+
+.pants {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 050308.png');
+  background-size: cover; 
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; 
+}
+.pants:active {
+  transform: scale(0.95); 
+  filter: brightness(0.9); 
+}
+
+
+.greenskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 050408.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.greenskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.whiteskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 050505.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.whiteskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+/* **************************************************************** */
+
+.buttons6 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container6 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.whitetrousers {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193336.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.whitetrousers:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.pinkpants {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193409.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkpants:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.denimskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193510.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.denimskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.pinkskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193600.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+
+}
+/* *************************************************************************** */
+
+.buttons7 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container7 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.blacktrousers {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193654.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.blacktrousers:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.wideleg {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193732.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.wideleg:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.floralskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193819.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.floralskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.pinkshort {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 193858.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkshort:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+/* ******************************************************************* */
+
+.buttons8 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container8 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.sweetpants {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 194442.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.sweetpants:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.boyfriendtrousers {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 194535.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.boyfriendtrousers:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.bluetrousers {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 194631.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.bluetrousers:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.miniskirt {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 194712.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.miniskirt:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+/* ************************************************************ */
+
+.buttons9 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container9 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.reddress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 050936.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.reddress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.floralpinkdress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 051047.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.floralpinkdress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.yellowdress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 051124.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.yellowdress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.whitedress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 190301.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.whitedress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+/* *********************************************************************************** */
+.buttons10 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container10 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.blackdress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 190521.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.blackdress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.bluedress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 190628.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.bluedress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.orangefloraldress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 190715.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.orangefloraldress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.pinkdress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 191621.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.pinkdress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+/* *************************************************************************** */
+/* *********************************************************************************** */
+.buttons11 {
+    display: flex; /* عشان يبقوا جنب بعض */
+    gap: 20px; /* مسافة بين الزراير */
+}
+
+.btn-container11 p {
+    display: block; /* بيخلي البلوك ينزل سطر لوحده */
+    white-space: pre-line; /* بيحترم المسافات والسطور اللي انت كتبها في HTML */
+    text-align: center; /* يخلي الكلام في النص تحت الزرار */
+    margin-top: 5px;
+}
+
+.shortdress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 191712.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.shortdress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+.maxigreendress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 191834.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.maxigreendress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.purpledress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 191914.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.purpledress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+.colorfulldress {
+  width: 350px;
+  height: 400px;
+  background-image: url('static/images/Annotation 2025-08-13 191946.png');
+  background-size: cover; /* أو contain لو عايز تناسب كامل */
+  background-position: center;
+  border: 2px solid hotpink;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: transform 0.1s ease; /* عشان الحركة تبقى ناعمة */
+}
+.colorfulldress:active {
+  transform: scale(0.95); /* تصغير بسيط كأنه اتكع */
+  filter: brightness(0.9); /* تغميق بسيط للصورة */
+}
+
+
+/* *************************************************************************** */
+/* *********************************************************************************** */
+
+
+
+/* *************************************************************************** */

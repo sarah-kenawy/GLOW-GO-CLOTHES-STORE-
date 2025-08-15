@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>GLOW&GO</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Hello in GLOW&GO!</h1>
+        <h4>clothes like you havn't seen before!</h4>
+    </header>
+
+
+    <nav>
+        <button class="top-button" onclick="window.location.href='TOPS.html'">TOPS</button>
+        <button class="bottom-button" onclick="window.location.href='BOTTOMS.html'">Bottoms</button>
+        <button class="dress-button" onclick="window.location.href='DRESSES.html'">Dresses</button>
+    </nav>
+
+    <!-- ***************************************************************************** -->
+
+    <!-- فورم الطلب (مخفي في الأول) -->
+<div id="orderForm" style="display:none;">
+    <form id="orderDetails">
+        <label>المنتج:</label>
+        <input type="text" id="productName" readonly><br>
+
+        <label>الكمية:</label>
+        <input type="number" id="quantity" required><br>
+
+        <label>الاسم:</label>
+        <input type="text" id="customerName" required><br>
+
+        <label>رقم الهاتف:</label>
+        <input type="tel" id="phone" required><br>
+
+        <label>العنوان:</label>
+        <input type="text" id="address" required><br>
+
+        <label>الإيميل:</label>
+        <input type="email" id="email" required><br>
+
+        <label>المقاس:</label>
+        <select id="size" required>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+        </select><br>
+
+        <button type="submit">إرسال الطلب</button>
+        <button type="button" onclick="closeForm()">إلغاء</button>
+    </form>
+</div>
+
+</body>
+</html>
